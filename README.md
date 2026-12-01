@@ -69,6 +69,7 @@
 
 ---
 
+
 ### 📜 Certifications
 
 - 🎓 **Databricks Fundamentals** — Databricks (2026)
